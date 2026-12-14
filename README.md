@@ -48,7 +48,7 @@ android {
 
 dependencies {
     ...
-    implementation 'io.carrotquest:android-sdk:3.6.0-usRelease'
+    implementation 'io.carrotquest:android-sdk:3.6.1-usRelease'
 }
 ```
 
